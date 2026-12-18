@@ -1,9 +1,10 @@
 id,nombre,descripcion
-1,Flexiones,"Fortalecer el tren superior"
+1,Flexiones,"Fortalecer el pecho y brazos"
+2,Remo con barra,"Fortalecer la espalda y brazos"
 3,Abdominales,"Fortalecer el abdomen"
-4,Plancha,"Fortalecer el abdomen"
+4,"Plancha ","Fortalecer el core "
 5,"Jalon en polea","Fortalecer espalda"
 6,Sentadillas,"Fortalecer las piernas"
 7,Zancadas,"Fortalecer piernas y glúteos"
 8,"Press de banca","Fortalecer el pecho"
-10,"Press militar","Fortalecer los hombros"
+9,"Press militar","Fortalecer los hombros"
